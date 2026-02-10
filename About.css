@@ -1,0 +1,161 @@
+/* About Section */
+.about-section {
+  width: 85%;
+  margin: auto;
+  padding-top: 200px;
+}
+
+/* Title */
+.about-me h5 {
+  color: #777;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.about-me h3 {
+  font-size: 46px;
+  text-align: center;
+}
+
+/* Main Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr;
+  gap: 50px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+/* Image */
+.profile-img img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Text */
+.about-text {
+  align-self: flex-start;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* Sub Grid (Cards) */
+.sub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+/* Card */
+.card {
+  border: 4px solid transparent;
+  border-radius: 10px;
+  background-color: white;
+  padding: 35px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  background-color: #fbf4fe;
+  border-right: 4px solid black;
+  border-bottom: 4px solid #000000;
+}
+
+.card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.card p {
+  font-size: 16px;
+  color: #555;
+  margin: 5px 0;
+}
+
+/* ========================= */
+/* 📱 Tablet */
+/* ========================= */
+@media (max-width: 992px) {
+
+  .about-section {
+    width: 90%;
+    padding-top: 120px;
+  }
+
+  .about-me h3 {
+    font-size: 36px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .profile-img img {
+    height: 420px;
+  }
+
+  .sub-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px;
+  }
+}
+
+/* ========================= */
+/* 📱 Mobile */
+/* ========================= */
+@media (max-width: 600px) {
+
+  .about-section {
+    width: 100%;
+    padding-top: 80px;
+  }
+
+  .about-me h5 {
+    font-size: 12px;
+  }
+
+  .about-me h3 {
+    font-size: 26px;
+  }
+
+  .about-text p {
+    font-size: 15px;
+  }
+
+  .profile-img img {
+    height: 320px;
+    border-radius: 18px;
+  }
+
+  .sub-grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .card {
+    padding: 25px 20px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+}
